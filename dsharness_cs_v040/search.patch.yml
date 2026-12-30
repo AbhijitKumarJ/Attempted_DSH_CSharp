@@ -1,0 +1,6 @@
+- insert:
+    - id: session-search-sqlite
+      name: '@deepseek-ai/dsh-session-search-sqlite'
+      config:
+        indexPath: !expr dshHomePath('search.sqlite')
+        warmup: false

@@ -1,0 +1,63 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>dsh</AssemblyName>
+    <RootNamespace>Dsh.Cli</RootNamespace>
+    <PublishAot>true</PublishAot>
+    <OptimizationPreference>Speed</OptimizationPreference>
+    <StripSymbols>true</StripSymbols>
+    <StackTraceSupport>false</StackTraceSupport>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <JsonSerializerIsReflectionEnabledByDefault>false</JsonSerializerIsReflectionEnabledByDefault>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Cordis.Net\Cordis.Net.csproj" />
+    <ProjectReference Include="..\Cordis.Net.Loader\Cordis.Net.Loader.csproj" />
+    <ProjectReference Include="..\Dsh.Core.Scope\Dsh.Core.Scope.csproj" />
+    <ProjectReference Include="..\Dsh.Llm.Core\Dsh.Llm.Core.csproj" />
+    <ProjectReference Include="..\Dsh.Core.Session\Dsh.Core.Session.csproj" />
+    <ProjectReference Include="..\Dsh.Core.SystemPrompt\Dsh.Core.SystemPrompt.csproj" />
+    <ProjectReference Include="..\Dsh.Core.Tools\Dsh.Core.Tools.csproj" />
+    <ProjectReference Include="..\Dsh.Llm.DeepSeek\Dsh.Llm.DeepSeek.csproj" />
+    <ProjectReference Include="..\Dsh.Core.Agent\Dsh.Core.Agent.csproj" />
+    <ProjectReference Include="..\Dsh.Core.AgentLoop\Dsh.Core.AgentLoop.csproj" />
+    <ProjectReference Include="..\Dsh.Session.Persistence.Jsonl\Dsh.Session.Persistence.Jsonl.csproj" />
+    <ProjectReference Include="..\Dsh.Session.Projection\Dsh.Session.Projection.csproj" />
+    <ProjectReference Include="..\Dsh.Compaction.Basic\Dsh.Compaction.Basic.csproj" />
+    <ProjectReference Include="..\Dsh.Sdk.Protocol\Dsh.Sdk.Protocol.csproj" />
+    <ProjectReference Include="..\Dsh.Sdk.Server\Dsh.Sdk.Server.csproj" />
+    <ProjectReference Include="..\Dsh.Session.WorkingDirectory\Dsh.Session.WorkingDirectory.csproj" />
+    <ProjectReference Include="..\Dsh.Tool.ReadImage\Dsh.Tool.ReadImage.csproj" />
+    <ProjectReference Include="..\Dsh.Tool.ShellPersistent\Dsh.Tool.ShellPersistent.csproj" />
+    <ProjectReference Include="..\Dsh.Sdk.App\Dsh.Sdk.App.csproj" />
+    <ProjectReference Include="..\Dsh.Sandbox.Policy\Dsh.Sandbox.Policy.csproj" />
+    <ProjectReference Include="..\Dsh.Interaction.Approval\Dsh.Interaction.Approval.csproj" />
+    <ProjectReference Include="..\Dsh.Fs\Dsh.Fs.csproj" />
+    <ProjectReference Include="..\Dsh.Tool.Fs\Dsh.Tool.Fs.csproj" />
+    <ProjectReference Include="..\Dsh.Tool.FsSearch\Dsh.Tool.FsSearch.csproj" />
+    <ProjectReference Include="..\Dsh.Ptc.Runtime\Dsh.Ptc.Runtime.csproj" />
+    <ProjectReference Include="..\Dsh.Core.ToolExecutor.Ptc\Dsh.Core.ToolExecutor.Ptc.csproj" />
+    <ProjectReference Include="..\Dsh.Ptc.Runtime.Node\Dsh.Ptc.Runtime.Node.csproj" />
+    <ProjectReference Include="..\Dsh.Sandbox.Local\Dsh.Sandbox.Local.csproj" />
+    <ProjectReference Include="..\Dsh.Core.Commands\Dsh.Core.Commands.csproj" />
+    <ProjectReference Include="..\Dsh.Interaction.UserQuestions\Dsh.Interaction.UserQuestions.csproj" />
+    <ProjectReference Include="..\Dsh.Plan.Mode\Dsh.Plan.Mode.csproj" />
+    <ProjectReference Include="..\Dsh.Subagent.Core\Dsh.Subagent.Core.csproj" />
+    <ProjectReference Include="..\Dsh.Subagent.InProcess\Dsh.Subagent.InProcess.csproj" />
+    <ProjectReference Include="..\Dsh.Tool.Subagent\Dsh.Tool.Subagent.csproj" />
+    <ProjectReference Include="..\Dsh.Subagent.External\Dsh.Subagent.External.csproj" />
+    <ProjectReference Include="..\Dsh.Acp.Server\Dsh.Acp.Server.csproj" />
+    <ProjectReference Include="..\Dsh.Workflow\Dsh.Workflow.csproj" />
+    <ProjectReference Include="..\Dsh.Goal\Dsh.Goal.csproj" />
+    <ProjectReference Include="..\Dsh.Headless\Dsh.Headless.csproj" />
+    <ProjectReference Include="..\Dsh.Context\Dsh.Context.csproj" />
+    <ProjectReference Include="..\Dsh.Llm.AuxiliaryModel\Dsh.Llm.AuxiliaryModel.csproj" />
+    <ProjectReference Include="..\Dsh.Interaction.ActionCards\Dsh.Interaction.ActionCards.csproj" />
+    <ProjectReference Include="..\Dsh.Session.Search\Dsh.Session.Search.csproj" />
+    <ProjectReference Include="..\Dsh.Session.Search.Sqlite\Dsh.Session.Search.Sqlite.csproj" />
+    <ProjectReference Include="..\Dsh.Session.Persistence.Sqlite\Dsh.Session.Persistence.Sqlite.csproj" />
+    <ProjectReference Include="..\Dsh.Workspace\Dsh.Workspace.csproj" />
+    <ProjectReference Include="..\Dsh.Presets\Dsh.Presets.csproj" />
+    <ProjectReference Include="..\Dsh.Llm.Generic\Dsh.Llm.Generic.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <IsPackable>false</IsPackable>
+    <JsonSerializerIsReflectionEnabledByDefault>false</JsonSerializerIsReflectionEnabledByDefault>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.13.0" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="3.0.2" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Dsh.Session.Persistence.Jsonl\Dsh.Session.Persistence.Jsonl.csproj" />
+    <ProjectReference Include="..\..\src\Dsh.Session.Persistence.Sqlite\Dsh.Session.Persistence.Sqlite.csproj" />
+    <ProjectReference Include="..\..\src\Dsh.Session.Search\Dsh.Session.Search.csproj" />
+    <ProjectReference Include="..\..\src\Dsh.Session.Search.Sqlite\Dsh.Session.Search.Sqlite.csproj" />
+    <ProjectReference Include="..\..\src\Dsh.Cli\Dsh.Cli.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>Dsh.Sdk.Protocol</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Dsh.Core.Session\Dsh.Core.Session.csproj" />
+    <ProjectReference Include="..\Dsh.Llm.Core\Dsh.Llm.Core.csproj" />
+  </ItemGroup>
+</Project>

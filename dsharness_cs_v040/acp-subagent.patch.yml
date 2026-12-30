@@ -1,0 +1,8 @@
+- id: subagent-acp
+  disabled: false
+  config:
+    providerName: acp
+    command: dsh
+    args: ["--profile", "acp"]
+    permissionPolicy: deny-all
+    passthroughEnv: ["DEEPSEEK_API_KEY"]

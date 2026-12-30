@@ -1,0 +1,7 @@
+timestamp: 2026-12-30T08:58:38Z
+example: 05-context-workspace-presets
+DSH_HOME: examples/05-context-workspace-presets/dsh-home
+command: ./artifacts/aot/dsh --profile sdk --patch context.patch.yml --patch workspace-tools.patch.yml --patch presets.patch.yml --dump-config
+---
+dump_exit_code: 0
+check: OK (all 13 context, workspace, and preset rows composed)

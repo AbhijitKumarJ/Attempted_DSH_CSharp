@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <IsPackable>false</IsPackable>
+    <JsonSerializerIsReflectionEnabledByDefault>false</JsonSerializerIsReflectionEnabledByDefault>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.13.0" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="3.0.2" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Dsh.Llm.Core\Dsh.Llm.Core.csproj" />
+    <ProjectReference Include="..\..\src\Dsh.Sandbox.Policy\Dsh.Sandbox.Policy.csproj" />
+    <ProjectReference Include="..\..\src\Dsh.Sandbox.Local\Dsh.Sandbox.Local.csproj" />
+    <ProjectReference Include="..\..\src\Dsh.Tool.ShellPersistent\Dsh.Tool.ShellPersistent.csproj" />
+    <ProjectReference Include="..\..\src\Dsh.Core.Session\Dsh.Core.Session.csproj" />
+    <ProjectReference Include="..\..\src\Dsh.Core.SystemPrompt\Dsh.Core.SystemPrompt.csproj" />
+    <ProjectReference Include="..\..\src\Dsh.Core.Agent\Dsh.Core.Agent.csproj" />
+    <ProjectReference Include="..\..\src\Dsh.Ptc.Runtime\Dsh.Ptc.Runtime.csproj" />
+    <ProjectReference Include="..\..\src\Dsh.Ptc.Runtime.Node\Dsh.Ptc.Runtime.Node.csproj" />
+    <ProjectReference Include="..\..\src\Dsh.Core.ToolExecutor.Ptc\Dsh.Core.ToolExecutor.Ptc.csproj" />
+  </ItemGroup>
+</Project>

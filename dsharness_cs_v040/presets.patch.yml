@@ -1,0 +1,11 @@
+- insert:
+    - id: agent-instructions
+      name: '@deepseek-ai/dsh-agent-instructions'
+      config:
+        maxBytes: 32768
+    - id: command-compact
+      name: '@deepseek-ai/dsh-command-compact'
+    - id: skill-filesystem
+      name: '@deepseek-ai/dsh-skill-filesystem'
+    - id: sdk-preset
+      name: '@deepseek-ai/dsh-sdk-preset'

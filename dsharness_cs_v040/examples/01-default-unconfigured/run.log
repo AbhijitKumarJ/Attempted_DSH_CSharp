@@ -1,0 +1,11 @@
+timestamp: 2026-12-30T08:58:35Z
+example: 01-default-unconfigured
+DSH_HOME: examples/01-default-unconfigured/dsh-home
+DSH_PROVIDER: <unset>
+command: ./artifacts/aot/dsh --profile sdk --dump-config
+---
+exit_code: 0
+check: OK (no implicit provider mounted in default sdk profile)
+probe_command: (printf '%s\n' '<initialize>'; sleep 1) | ./artifacts/aot/dsh --profile sdk
+probe_output:
+{"jsonrpc":"2.0","id":"1","error":{"code":-32602,"message":"No LLM adapter is registered for provider \u0027unconfigured\u0027. Configure one explicitly with --provider \u003Copenai|anthropic|deepseek\u003E, $DSH_PROVIDER, or --patch \u003Cprovider.patch.yml\u003E."}}

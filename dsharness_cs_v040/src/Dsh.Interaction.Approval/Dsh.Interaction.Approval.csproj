@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>Dsh.Interaction.Approval</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Cordis.Net\Cordis.Net.csproj" />
+    <ProjectReference Include="..\Dsh.Core.Scope\Dsh.Core.Scope.csproj" />
+    <ProjectReference Include="..\Dsh.Core.Session\Dsh.Core.Session.csproj" />
+    <ProjectReference Include="..\Dsh.Core.SystemPrompt\Dsh.Core.SystemPrompt.csproj" />
+    <ProjectReference Include="..\Dsh.Core.Tools\Dsh.Core.Tools.csproj" />
+    <ProjectReference Include="..\Dsh.Core.Agent\Dsh.Core.Agent.csproj" />
+    <ProjectReference Include="..\Dsh.Sdk.Server\Dsh.Sdk.Server.csproj" />
+  </ItemGroup>
+</Project>

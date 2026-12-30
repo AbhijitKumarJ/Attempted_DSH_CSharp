@@ -1,0 +1,6 @@
+- id: tool-executor-native
+  disabled: true
+- id: ptc-runtime-node
+  disabled: false
+- id: tool-executor-ptc
+  disabled: false

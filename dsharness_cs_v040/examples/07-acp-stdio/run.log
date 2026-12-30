@@ -1,0 +1,15 @@
+timestamp: 2026-12-30T09:03:05Z
+example: 07-acp-stdio
+DSH_HOME: examples/07-acp-stdio/dsh-home
+requests_file: examples/07-acp-stdio/requests.jsonl
+dump_command: ./artifacts/aot/dsh --profile acp --dump-config
+---
+dump_exit_code: 0
+acp_command: (cat examples/07-acp-stdio/requests.jsonl; sleep 1) | ./artifacts/aot/dsh --profile acp
+requests:
+{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":1,"clientInfo":{"name":"static-jsonrpc-example","version":"1.0.0"}}}
+{"jsonrpc":"2.0","id":2,"method":"session/list","params":{}}
+responses:
+{"jsonrpc":"2.0","id":1,"result":{"protocolVersion":1,"agentCapabilities":{"loadSession":false,"promptCapabilities":{"image":true,"audio":false,"embeddedContext":false},"mcpCapabilities":{"http":true,"sse":false},"sessionCapabilities":{"list":{},"resume":{},"close":{}}},"agentInfo":{"name":"dsh-acp","version":"1.0.0"}}}
+{"jsonrpc":"2.0","id":2,"result":{"sessions":[]}}
+check: OK (ACP initialize and session/list succeeded)

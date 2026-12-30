@@ -1,0 +1,9 @@
+- insert:
+    - id: llm-openai-compatible
+      name: '@dsh/llm-openai-compatible'
+      config:
+        providerName: openai
+        apiKeyEnv: OPENAI_API_KEY
+        baseUrlEnv: OPENAI_BASE_URL
+        contextWindow: !!js Number(process.env.DSH_CONTEXT_WINDOW ?? 128000)
+        streamIdleTimeoutMs: 300000

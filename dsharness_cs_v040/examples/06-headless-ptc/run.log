@@ -1,0 +1,10 @@
+timestamp: 2026-12-30T08:58:38Z
+example: 06-headless-ptc
+DSH_HOME: examples/06-headless-ptc/dsh-home
+DSH_MODEL: thinkingmachines/inkling-2-mini
+OPENAI_BASE_URL: <not set>
+OPENAI_API_KEY: <not set>
+command: ./artifacts/aot/dsh --profile headless --provider openai --patch ptc.patch.yml --dump-config
+---
+dump_exit_code: 0
+mode: offline dump-config (pass --live after creating examples/.env to call thinkingmachines/inkling-2-mini)

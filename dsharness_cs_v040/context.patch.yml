@@ -1,0 +1,9 @@
+- insert:
+    - id: working-directory-context
+      name: '@deepseek-ai/dsh-working-directory-context'
+      config:
+        required: true
+    - id: progress-updates
+      name: '@deepseek-ai/dsh-progress-updates'
+    - id: latest-reminder
+      name: '@deepseek-ai/dsh-latest-reminder'

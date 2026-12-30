@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>Dsh.Subagent.InProcess</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Cordis.Net\Cordis.Net.csproj" />
+    <ProjectReference Include="..\Dsh.Core.Session\Dsh.Core.Session.csproj" />
+    <ProjectReference Include="..\Dsh.Subagent.Core\Dsh.Subagent.Core.csproj" />
+  </ItemGroup>
+</Project>

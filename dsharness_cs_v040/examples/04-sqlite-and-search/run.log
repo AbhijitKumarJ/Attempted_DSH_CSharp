@@ -1,0 +1,15 @@
+timestamp: 2026-12-30T08:58:36Z
+example: 04-sqlite-and-search
+DSH_HOME: examples/04-sqlite-and-search/dsh-home
+command: ./artifacts/aot/dsh --profile sdk --patch sqlite.patch.yml --patch search.patch.yml --dump-config
+---
+dump_exit_code: 0
+boot_command: sleep 1 | ./artifacts/aot/dsh --profile sdk --patch sqlite.patch.yml --patch search.patch.yml
+boot_exit_code: 0
+dsh_home_contents:
+total 80
+drwxrwxrwx 3 abhijit abhijit  4096 Dec 30 14:28 .
+drwxr-xr-x 3 abhijit abhijit  4096 Dec 30 13:51 ..
+drwxrwxrwx 3 abhijit abhijit  4096 Dec 30 13:51 profiles
+-rw-r--r-- 1 abhijit abhijit 40960 Dec 30 13:52 search.sqlite
+-rw-r--r-- 1 abhijit abhijit 28672 Dec 30 13:51 sessions.sqlite

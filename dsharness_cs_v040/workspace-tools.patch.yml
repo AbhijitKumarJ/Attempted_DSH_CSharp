@@ -1,0 +1,13 @@
+- insert:
+    - id: workspace
+      name: '@deepseek-ai/dsh-workspace'
+    - id: session-title
+      name: '@deepseek-ai/dsh-session-title'
+    - id: session-query
+      name: '@deepseek-ai/dsh-session-query'
+    - id: session-environment
+      name: '@deepseek-ai/dsh-session-environment'
+    - id: tool-session-list
+      name: '@deepseek-ai/dsh-tool-session-list'
+    - id: tool-session-control
+      name: '@deepseek-ai/dsh-tool-session-control'

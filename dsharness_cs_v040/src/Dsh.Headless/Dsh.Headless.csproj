@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>Dsh.Headless</RootNamespace>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <JsonSerializerIsReflectionEnabledByDefault>false</JsonSerializerIsReflectionEnabledByDefault>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Cordis.Net\Cordis.Net.csproj" />
+    <ProjectReference Include="..\Dsh.Core.Session\Dsh.Core.Session.csproj" />
+    <ProjectReference Include="..\Dsh.Core.Agent\Dsh.Core.Agent.csproj" />
+    <ProjectReference Include="..\Dsh.Llm.Core\Dsh.Llm.Core.csproj" />
+  </ItemGroup>
+</Project>

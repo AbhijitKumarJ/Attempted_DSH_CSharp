@@ -1,0 +1,9 @@
+- insert:
+    - id: llm-anthropic-compatible
+      name: '@dsh/llm-anthropic-compatible'
+      config:
+        providerName: anthropic
+        apiKeyEnv: ANTHROPIC_API_KEY
+        baseUrlEnv: ANTHROPIC_BASE_URL
+        contextWindow: !!js Number(process.env.DSH_CONTEXT_WINDOW ?? 200000)
+        streamIdleTimeoutMs: 300000

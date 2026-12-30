@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>Dsh.Sdk.App</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Cordis.Net\Cordis.Net.csproj" />
+    <ProjectReference Include="..\Cordis.Net.Loader\Cordis.Net.Loader.csproj" />
+    <ProjectReference Include="..\Dsh.Core.Agent\Dsh.Core.Agent.csproj" />
+    <ProjectReference Include="..\Dsh.Core.Session\Dsh.Core.Session.csproj" />
+    <ProjectReference Include="..\Dsh.Llm.Core\Dsh.Llm.Core.csproj" />
+    <ProjectReference Include="..\Dsh.Sdk.Server\Dsh.Sdk.Server.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,10 @@
+timestamp: 2026-12-30T08:58:36Z
+example: 03-anthropic-compatible
+DSH_HOME: examples/03-anthropic-compatible/dsh-home
+DSH_MODEL: thinkingmachines/inkling-2-mini
+ANTHROPIC_BASE_URL: <not set>
+ANTHROPIC_API_KEY: <not set>
+command: ./artifacts/aot/dsh --profile sdk --provider anthropic --dump-config
+---
+dump_exit_code: 0
+mode: offline dump-config (pass --live after creating examples/.env to call thinkingmachines/inkling-2-mini)

@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <IsPackable>false</IsPackable>
+    <JsonSerializerIsReflectionEnabledByDefault>false</JsonSerializerIsReflectionEnabledByDefault>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.13.0" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="3.0.2" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Cordis.Net\Cordis.Net.csproj" />
+    <ProjectReference Include="..\..\src\Dsh.Llm.Core\Dsh.Llm.Core.csproj" />
+    <ProjectReference Include="..\..\src\Dsh.Core.Session\Dsh.Core.Session.csproj" />
+    <ProjectReference Include="..\..\src\Dsh.Core.SystemPrompt\Dsh.Core.SystemPrompt.csproj" />
+    <ProjectReference Include="..\..\src\Dsh.Core.Tools\Dsh.Core.Tools.csproj" />
+    <ProjectReference Include="..\..\src\Dsh.Core.Agent\Dsh.Core.Agent.csproj" />
+    <ProjectReference Include="..\..\src\Dsh.Core.AgentLoop\Dsh.Core.AgentLoop.csproj" />
+    <ProjectReference Include="..\..\src\Dsh.Sdk.Server\Dsh.Sdk.Server.csproj" />
+    <ProjectReference Include="..\..\src\Dsh.Subagent.Core\Dsh.Subagent.Core.csproj" />
+    <ProjectReference Include="..\..\src\Dsh.Subagent.InProcess\Dsh.Subagent.InProcess.csproj" />
+    <ProjectReference Include="..\..\src\Dsh.Tool.Subagent\Dsh.Tool.Subagent.csproj" />
+  </ItemGroup>
+</Project>

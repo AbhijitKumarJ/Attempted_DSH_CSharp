@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>Dsh.Tool.ReadImage</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Cordis.Net\Cordis.Net.csproj" />
+    <ProjectReference Include="..\Dsh.Llm.Core\Dsh.Llm.Core.csproj" />
+    <ProjectReference Include="..\Dsh.Core.Agent\Dsh.Core.Agent.csproj" />
+    <ProjectReference Include="..\Dsh.Core.Tools\Dsh.Core.Tools.csproj" />
+    <ProjectReference Include="..\Dsh.Session.WorkingDirectory\Dsh.Session.WorkingDirectory.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,7 @@
+- id: sessions
+  disabled: true
+- insert:
+    - id: sessions-sqlite
+      name: '@deepseek-ai/dsh-session-persistence-sqlite'
+      config:
+        databasePath: !expr dshHomePath('sessions.sqlite')

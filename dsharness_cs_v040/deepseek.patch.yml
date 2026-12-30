@@ -1,0 +1,8 @@
+- insert:
+    - id: llm-deepseek
+      name: '@dsh/llm-deepseek-api-key'
+      config:
+        providerName: deepseek-official
+        apiKeyEnv: DEEPSEEK_API_KEY
+        contextWindow: !!js Number(process.env.DSH_CONTEXT_WINDOW ?? 1000000)
+        streamIdleTimeoutMs: 172800000

@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>Dsh.Util.Text</RootNamespace>
+  </PropertyGroup>
+</Project>

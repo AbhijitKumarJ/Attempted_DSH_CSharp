@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <IsPackable>false</IsPackable>
+    <JsonSerializerIsReflectionEnabledByDefault>false</JsonSerializerIsReflectionEnabledByDefault>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.13.0" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="3.0.2" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Dsh.Cli\Dsh.Cli.csproj" />
+    <ProjectReference Include="..\..\src\Dsh.Sdk.Client\Dsh.Sdk.Client.csproj" />
+    <ProjectReference Include="..\..\src\Dsh.Workflow\Dsh.Workflow.csproj" />
+    <ProjectReference Include="..\..\src\Dsh.Goal\Dsh.Goal.csproj" />
+    <ProjectReference Include="..\..\src\Dsh.Headless\Dsh.Headless.csproj" />
+  </ItemGroup>
+</Project>

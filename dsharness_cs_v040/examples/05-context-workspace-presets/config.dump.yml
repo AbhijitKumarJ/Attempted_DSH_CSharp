@@ -1,0 +1,300 @@
+# Composed Cordis tree for profile 'sdk' (all layers)
+# Expressions remain unevaluated.
+
+# source: dsh-base
+- id: llm
+  name: '@dsh/llm'
+
+# source: dsh-base
+- id: session
+  name: '@dsh/session'
+
+# source: dsh-base
+- id: session-projection
+  name: '@dsh/session-projection'
+
+# source: dsh-base
+- id: sessions
+  name: '@dsh/session-persistence-jsonl'
+  config:
+    directory: !expr dshHomePath('sessions')
+    compression: zstd
+
+# source: dsh-base
+- id: session-checkpoint-policy
+  name: '@dsh/session-checkpoint-policy'
+
+# source: dsh-base
+- id: system-prompt
+  name: '@dsh/system-prompt'
+  config:
+    includeHarnessIdentity: true
+    includeRuntimeContext: true
+    personaPrefix: !env DSH_SYSTEM_PROMPT ?? 'You are a coding agent powered by the {{model}} model.'
+
+# source: dsh-base
+- id: tools
+  name: '@dsh/tools'
+
+# source: dsh-base
+- id: tool-executor-native
+  name: '@dsh/tool-executor-native'
+
+# source: dsh-base
+- id: sandbox-policy
+  name: '@dsh/sandbox-policy'
+  config:
+    mode: !!js process.env.DSH_PERMISSION_MODE ?? 'workspace-write'
+    workspaceRoot: !cwd
+
+# source: dsh-base
+- id: sandbox-local
+  name: '@dsh/sandbox-local'
+
+# source: dsh-base
+- id: user-approval
+  name: '@dsh/user-approval'
+  config:
+    policy: ask
+
+# source: dsh-base
+- id: filesystem
+  name: '@dsh/fs-sandbox'
+
+# source: dsh-base
+- id: fs-observation-policy
+  name: '@dsh/fs-observation-policy'
+  disabled: true
+
+# source: dsh-base
+- id: working-directory
+  name: '@dsh/working-directory'
+  config:
+    defaultDirectory: !cwd
+
+# source: dsh-base
+- id: tool-working-directory
+  name: '@dsh/tool-working-directory'
+
+# source: dsh-base
+- id: tool-fs
+  name: '@dsh/tool-fs'
+  config:
+    read: true
+    readImage: true
+    write: true
+    edit: true
+    attachmentsDirectory: !expr dshHomePath('attachments/v1')
+
+# source: dsh-base
+- id: tool-fs-search
+  name: '@dsh/tool-fs-search'
+
+# source: dsh-base
+- id: tool-shell-persistent
+  name: '@dsh/tool-shell-persistent'
+
+# source: dsh-base
+- id: shell-bash
+  name: '@dsh/tool-bash'
+  disabled: !platform win32
+  config:
+    timeoutMs: 300000
+
+# source: dsh-base
+- id: shell-pwsh
+  name: '@dsh/tool-pwsh'
+  disabled: !platform '!win32'
+  config:
+    timeoutMs: 300000
+
+# source: dsh-base
+- id: token-meter
+  name: '@dsh/token-meter'
+
+# source: dsh-base
+- id: compaction-tool-result-pruner
+  name: '@dsh/compaction-tool-result-pruner'
+
+# source: dsh-base
+- id: compaction-basic
+  name: '@dsh/compaction-basic'
+
+# source: dsh-base
+- id: commands
+  name: '@dsh/commands'
+
+# source: dsh-base
+- id: user-questions
+  name: '@dsh/user-questions'
+
+# source: dsh-base
+- id: tool-ask-user
+  name: '@dsh/tool-ask-user'
+
+# source: dsh-base
+- id: plan-mode
+  name: '@dsh/plan-mode'
+
+# source: dsh-base
+- id: subagent
+  name: '@dsh/subagent'
+
+# source: dsh-base
+- id: subagent-spawn-in-process
+  name: '@dsh/subagent-spawn-in-process'
+  config:
+    providerName: spawn
+
+# source: dsh-base
+- id: subagent-fork-in-process
+  name: '@dsh/subagent-fork-in-process'
+  config:
+    providerName: fork
+
+# source: dsh-base
+- id: tool-subagent
+  name: '@dsh/tool-subagent'
+  config:
+    provider: spawn
+    toolName: subagent
+
+# source: dsh-base
+- id: tool-subagent-fork
+  name: '@dsh/tool-subagent-fork'
+  config:
+    provider: fork
+    toolName: subagent_fork
+
+# source: dsh-base
+- id: tool-subagent-control
+  name: '@dsh/tool-subagent-control'
+  config:
+    interrupt: false
+
+# source: dsh-base
+- id: subagent-acp
+  name: '@dsh/subagent-acp'
+  disabled: true
+
+# source: dsh-base
+- id: subagent-subprocess
+  name: '@dsh/subagent-subprocess'
+  disabled: true
+
+# source: dsh-base
+- id: ptc-runtime-node
+  name: '@dsh/ptc-runtime-node'
+  disabled: true
+
+# source: dsh-base
+- id: tool-executor-ptc
+  name: '@dsh/tool-executor-ptc'
+  disabled: true
+  config:
+    maxSubCallsPerMinute: 1024
+    maxParallelSubCalls: 10
+
+# source: dsh-base
+- id: goal
+  name: '@deepseek-ai/dsh-goal'
+
+# source: dsh-base
+- id: goal-round-driver
+  name: '@deepseek-ai/dsh-goal-round-driver'
+
+# source: dsh-base
+- id: tool-goal
+  name: '@deepseek-ai/dsh-tool-goal'
+
+# source: dsh-base
+- id: command-goal
+  name: '@deepseek-ai/dsh-command-goal'
+
+# source: dsh-base
+- id: workflow-ptc
+  name: '@deepseek-ai/dsh-workflow-ptc'
+  config:
+    provider: spawn
+
+# source: dsh-base
+- id: tool-workflow
+  name: '@deepseek-ai/dsh-tool-workflow'
+
+# source: dsh-base
+- id: agent
+  name: '@dsh/agent'
+
+# source: dsh-base
+- id: agent-loop
+  name: '@dsh/agent-loop'
+
+# source: dsh-sdk-app
+- id: sdk-app-startup
+  name: '@dsh/sdk-app'
+  config:
+    profile: sdk
+
+# source: dsh-sdk-app
+- id: sdk-jsonrpc-server
+  name: sdk-jsonrpc-server
+  inject: [sdkAppStartup, agents]
+  disabled: !ctx sdkAppStartup.exitedEarly
+  config:
+    maxTokensAsSuccess: false
+
+# source: context.patch.yml
+- id: working-directory-context
+  name: '@deepseek-ai/dsh-working-directory-context'
+  config:
+    required: true
+
+# source: context.patch.yml
+- id: progress-updates
+  name: '@deepseek-ai/dsh-progress-updates'
+
+# source: context.patch.yml
+- id: latest-reminder
+  name: '@deepseek-ai/dsh-latest-reminder'
+
+# source: workspace-tools.patch.yml
+- id: workspace
+  name: '@deepseek-ai/dsh-workspace'
+
+# source: workspace-tools.patch.yml
+- id: session-title
+  name: '@deepseek-ai/dsh-session-title'
+
+# source: workspace-tools.patch.yml
+- id: session-query
+  name: '@deepseek-ai/dsh-session-query'
+
+# source: workspace-tools.patch.yml
+- id: session-environment
+  name: '@deepseek-ai/dsh-session-environment'
+
+# source: workspace-tools.patch.yml
+- id: tool-session-list
+  name: '@deepseek-ai/dsh-tool-session-list'
+
+# source: workspace-tools.patch.yml
+- id: tool-session-control
+  name: '@deepseek-ai/dsh-tool-session-control'
+
+# source: presets.patch.yml
+- id: agent-instructions
+  name: '@deepseek-ai/dsh-agent-instructions'
+  config:
+    maxBytes: 32768
+
+# source: presets.patch.yml
+- id: command-compact
+  name: '@deepseek-ai/dsh-command-compact'
+
+# source: presets.patch.yml
+- id: skill-filesystem
+  name: '@deepseek-ai/dsh-skill-filesystem'
+
+# source: presets.patch.yml
+- id: sdk-preset
+  name: '@deepseek-ai/dsh-sdk-preset'
