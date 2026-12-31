@@ -6,7 +6,7 @@ obj/
 *.user
 *.suo
 TestResults/
-artifacts/
+#artifacts/
 examples/.env
 examples/*/dsh-home/
 
